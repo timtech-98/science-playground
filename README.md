@@ -8,9 +8,9 @@ Ein 3D-Labor im Browser: 16 interaktive Versuche aus Physik, Chemie und Wärmele
 
 ## Warum es das gibt
 
-Beim Lernen für Naturwissenschaften im Studium kam mir der Gedanke: Wäre es nicht cool, Versuche einfach simulieren zu können, ohne ständig etwas aufzubauen? Zu Hause hat ja niemand Sensoren und Messgeräte herumstehen.
+In meinem Studium steht die Klausur in Naturwissenschaften an, mit Physik und Chemie. Formeln auswendig lernen ist das eine. Ich wollte lieber selbst an den Werten drehen und sehen, was sich dadurch ändert.
 
-Also habe ich mit Coding-Agenten dieses Labor gebaut. Man verändert Werte, startet den Versuch und sieht sofort, was passiert. Das Projekt ist noch in Entwicklung. Wenn es weit genug ist, möchte ich es gerne meiner Hochschule anbieten.
+Für jede Aufgabe einen echten Versuch aufzubauen, ist aber ziemlich aufwendig. Deshalb gibt es das Labor jetzt im Browser, gebaut mithilfe von Coding-Agenten. Fertig ist es noch nicht, aber vielleicht hilft es irgendwann auch anderen Studierenden.
 
 ## Was man damit machen kann
 
