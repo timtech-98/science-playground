@@ -73,7 +73,7 @@ src/
 
 Die Versuche sind vereinfachte Modelle, wie man sie aus der Vorlesung kennt. Bei der schiefen Ebene bleibt der Körper liegen, solange die Haftreibung reicht:
 
-$$mg\sin\alpha \le \mu_H\, mg\cos\alpha$$
+$$mg\sin\alpha \le \mu_H mg\cos\alpha$$
 
 Sonst rutscht er mit
 
