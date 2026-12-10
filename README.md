@@ -2,6 +2,8 @@
 
 Ein 3D-Labor im Browser: 16 interaktive Versuche aus Physik, Chemie und Wärmelehre, zum Ausprobieren und Nachrechnen.
 
+**[Direkt im Browser ausprobieren](https://timtech-98.github.io/science-playground/)**
+
 ![Versuch Die schiefe Ebene mit eingeblendeten Kraftpfeilen](docs/schiefe-ebene.webp)
 
 ## Warum es das gibt
