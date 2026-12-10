@@ -1,0 +1,60 @@
+.incline-unknown-controls {
+  display: grid;
+  gap: 13px;
+  padding: 12px 14px 14px;
+  font-size: 13px;
+}
+
+.incline-unknown-controls p {
+  margin: 0;
+  color: var(--lab-muted);
+  line-height: 1.5;
+}
+
+.incline-unknown-controls fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 5px 0 0;
+  border: 0;
+  border-top: 1px solid var(--lab-line);
+}
+
+.incline-unknown-controls legend {
+  padding-right: 9px;
+  color: var(--lab-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.incline-unknown-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px 8px;
+}
+
+.incline-unknown-options label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 27px;
+  font-size: 12px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.incline-unknown-options input {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  accent-color: var(--lab-accent);
+  cursor: pointer;
+}
+
+.incline-unknown-controls .lab-secondary { justify-self: start; }
+.incline-unknown-controls .lab-secondary:disabled { opacity: .5; cursor: default; }
+.incline-locked-parameter { padding-bottom: 8px; }
+.incline-locked-parameter .lab-parameter-caption > span { color: #edf2fa; font-size: 13px; font-weight: 620; }
+.incline-locked-parameter small { display: block; margin-top: 4px; color: var(--lab-muted); font-size: 11px; }
+.lab-parameter-caption output.incline-unknown-value, .lab-force-row dd.incline-unknown-value,
+.lab-measurement dd.incline-unknown-value, .lab-time[data-unknown] { color: var(--lab-accent); }

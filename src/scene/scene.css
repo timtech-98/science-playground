@@ -1,0 +1,55 @@
+.incline-scene {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  isolation: isolate;
+  background: #1a1a1a;
+}
+
+.incline-scene canvas {
+  display: block;
+  touch-action: none;
+  cursor: grab;
+}
+
+.incline-scene canvas:active {
+  cursor: grabbing;
+}
+
+.scene-force-label {
+  display: block;
+  font: italic 650 clamp(15px, 2vw, 24px) Georgia, serif;
+  line-height: 0.85;
+  text-shadow: 0 1px 3px #171818, 0 0 12px currentColor;
+  user-select: none;
+}
+
+.scene-force-label sub {
+  font-size: 0.58em;
+  margin-left: 0.09em;
+}
+
+.scene-angle-value {
+  display: block;
+  color: #d8f4ff;
+  padding: 0.36rem 0.54rem;
+  border-radius: 0.28rem;
+  font: 600 0.72rem/1.1 'DM Sans Variable', sans-serif;
+  font-variant-numeric: tabular-nums;
+  background: #17252ee8;
+  border: 1px solid #a5d0df63;
+  user-select: none;
+}
+
+.scene-fallback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #dbe1df;
+  padding: 2rem;
+  text-align: center;
+}
+.bench-stage { position: absolute; inset: 0; overflow: hidden; }
+.bench-stage:not([aria-hidden]) canvas { display: block; touch-action: none; cursor: grab; }
+.bench-stage:not([aria-hidden]) canvas:active { cursor: grabbing; }

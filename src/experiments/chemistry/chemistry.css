@@ -1,0 +1,34 @@
+.chem-control select {
+  display: block;
+  width: 100%;
+  margin-top: 0.45rem;
+  padding: 0.45rem 0.55rem;
+  border: 1px solid #ffffff26;
+  border-radius: 0.4rem;
+  color: #e7edf5;
+  background: #202b39;
+  font: inherit;
+}
+
+.chem-balance table {
+  width: 100%;
+  margin: 0.5rem 0 0.25rem;
+  border-collapse: collapse;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.chem-balance caption {
+  margin-bottom: 0.35rem;
+  color: #d7e4f1;
+  text-align: left;
+  font-weight: 650;
+}
+
+.chem-balance :is(th, td) {
+  padding: 0.28rem 0.45rem;
+  border-bottom: 1px solid #ffffff19;
+}
+
+.chem-balance tr[data-mismatch] td { color: #ffd091; }
+.chem-balance p { margin: 0.7rem 0 0; color: #d3e1f0; line-height: 1.55; }
