@@ -1,6 +1,8 @@
 # Science Playground
 
-Ein 3D-Labor im Browser: 16 interaktive Versuche aus Physik, Chemie und Wärmelehre, zum Ausprobieren und Nachrechnen.
+> 🚧 **Noch in Entwicklung.** Das Labor lässt sich schon ausprobieren, es ist aber noch nicht fertig. Versuche und Funktionen können sich noch ändern.
+
+Ein 3D-Labor im Browser: bisher 16 interaktive Versuche aus Physik, Chemie und Wärmelehre, zum Ausprobieren und Nachrechnen.
 
 **[Direkt im Browser ausprobieren](https://timtech-98.github.io/science-playground/)**
 
@@ -10,7 +12,7 @@ Ein 3D-Labor im Browser: 16 interaktive Versuche aus Physik, Chemie und Wärmele
 
 Physik und Chemie versteht man am besten, wenn man etwas ausprobiert. Statt nur Formeln zu lernen, wollte ich selbst an den Werten drehen und sehen, was sich dadurch ändert.
 
-Für jede Aufgabe einen echten Versuch aufzubauen, ist aber ziemlich aufwendig. Deshalb gibt es das Labor jetzt im Browser, gebaut mithilfe von Coding-Agenten. Fertig ist es noch nicht, aber vielleicht hilft es irgendwann auch anderen Studierenden.
+Für jede Aufgabe einen echten Versuch aufzubauen, ist aber ziemlich aufwendig. Deshalb gibt es das Labor jetzt im Browser, gebaut mithilfe von Coding-Agenten. Vielleicht hilft es irgendwann auch anderen Studierenden.
 
 ## Was man damit machen kann
 
